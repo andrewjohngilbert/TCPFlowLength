@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
@@ -10,19 +10,54 @@
     gtag('config', 'G-81D6829LG0');
   </script>
 
-  <!-- Canonical (update to your final URL) -->
-  <link rel="canonical" href="https://andrewjohngilbert.github.io/TCPFlowLength/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Early TCP Flow Length Regression with Machine Learning</title>
+  <meta name="description" content="Early TCP Flow Length Regression with Machine Learning (WCNC 2026). LSTM ensemble with Mixture Density Network for early TCP flow-length prediction from the first 400 ms of traffic, evaluated on CAIDA and MAWI traces.">
+  <meta name="keywords" content="TCP flow length, flow prediction, SDN, elephant flow, regression, LSTM, MDN, CAIDA, MAWI, WCNC 2026, Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert">
+  <meta name="author" content="Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/TCPFlowLength/">
 
-  <!-- Structured data (JSON-LD) -->
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/TCPFlowLength/">
+  <meta property="og:title" content="Early TCP Flow Length Regression with Machine Learning">
+  <meta property="og:description" content="WCNC 2026. Data-driven framework for early TCP flow-length prediction using tokenised flows, LSTM ensembles, and Mixture Density Network regression, improving accuracy on CAIDA and MAWI datasets.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Teaser.jpg">
+  <meta property="og:image:width" content="1022">
+  <meta property="og:image:height" content="600">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Early TCP Flow Length Regression with Machine Learning">
+  <meta name="twitter:description" content="WCNC 2026. Data-driven framework for early TCP flow-length prediction using tokenised flows, LSTM ensembles, and Mixture Density Network regression, improving accuracy on CAIDA and MAWI datasets.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Teaser.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Early TCP Flow Length Regression with Machine Learning">
+  <meta name="citation_author" content="Anthony Orme">
+  <meta name="citation_author" content="Anthony Adeyemi-Ejeye">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="IEEE Wireless Communications and Networking Conference (WCNC)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Paper.pdf">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     "headline": "Early TCP Flow Length Regression with Machine Learning",
     "author": [
-      { "@type": "Person", "name": "Anthony Orme" },
-      { "@type": "Person", "name": "Anthony Adeyemi-Ejeye" },
-      { "@type": "Person", "name": "Andrew Gilbert" }
+      {
+        "@type": "Person",
+        "name": "Anthony Orme"
+      },
+      {
+        "@type": "Person",
+        "name": "Anthony Adeyemi-Ejeye"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
     ],
     "datePublished": "2026-04-01",
     "publisher": {
@@ -30,7 +65,7 @@
       "name": "2026 IEEE Wireless Communications and Networking Conference (WCNC), Track 4: Emerging Technologies, Network Architectures, and Applications"
     },
     "url": "https://andrewjohngilbert.github.io/TCPFlowLength/",
-    "image": "assets/TCPFlowLength-Teaser.jpg",
+    "image": "https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Teaser.jpg",
     "description": "We present a scalable machine learning framework for early and continuous TCP flow-length prediction from the first 400 ms of traffic. Tokenised TCP flows are processed by an ensemble of LSTM networks, whose features feed a Mixture Density Network that outputs a probabilistic flow-length estimate. Evaluated on CAIDA and MAWI traces, the method reduces mean absolute error versus state-of-the-art baselines and enables proactive SDN traffic engineering.",
     "keywords": [
       "TCP flow length",
@@ -44,172 +79,80 @@
       "WCNC 2026"
     ],
     "sameAs": [
-      "https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength_Paper.pdf"
+      "https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Paper.pdf"
     ]
   }
   </script>
 
-  <meta charset="utf-8">
-  <meta name="description" content="Early TCP Flow Length Regression with Machine Learning (WCNC 2026). LSTM ensemble with Mixture Density Network for early TCP flow-length prediction from the first 400 ms of traffic, evaluated on CAIDA and MAWI traces.">
-  <meta property="og:title" content="Early TCP Flow Length Regression with Machine Learning"/>
-  <meta property="og:description" content="WCNC 2026. Data-driven framework for early TCP flow-length prediction using tokenised flows, LSTM ensembles, and Mixture Density Network regression, improving accuracy on CAIDA and MAWI datasets."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/TCPFlowLength/"/>
-  <meta property="og:image" content="assets/TCPFlowLength-Teaser.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-  <meta name="twitter:title" content="Early TCP Flow Length Regression with Machine Learning">
-  <meta name="twitter:description" content="WCNC 2026. LSTM ensemble + Mixture Density Network for early TCP flow-length prediction from the first 400 ms of traffic on CAIDA and MAWI traces.">
-  <meta name="twitter:image" content="assets/TCPFlowLength-Teaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta name="keywords" content="TCP flow length, flow prediction, SDN, elephant flow, regression, LSTM, MDN, CAIDA, MAWI, WCNC 2026, Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert">
-  <meta name="author" content="Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Early TCP Flow Length Regression with Machine Learning</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
+<body class="project-page">
 
-<body>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Early TCP Flow Length Regression with Machine Learning</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/tonyorme/" target="_blank" rel="noopener">Anthony Orme</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/anthony-adeyemi-ejeye" target="_blank" rel="noopener">Anthony Adeyemi-Ejeye</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue"><a href="https://wcnc2026.ieee-wcnc.org/" target="_blank" rel="noopener">IEEE Wireless Communications and Networking Conference (WCNC) 2026</a>, Track 4: Emerging Technologies, Network Architectures, and Applications</p>
+      <div class="publication-links">
+        <a class="button" href="assets/TCPFlowLength-Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+      </div>
+    </div>
+  </header>
 
-          <h1 class="title is-1 publication-title">
-            Early TCP Flow Length Regression with Machine Learning
-          </h1>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://www.linkedin.com/in/tonyorme/" target="_blank">Anthony Orme</a>,
-            </span>
-            <span class="author-block">
-              <a href="https://www.surrey.ac.uk/people/anthony-adeyemi-ejeye" target="_blank">Anthony Adeyemi-Ejeye</a>,
-            </span>
-            <span class="author-block">
-              <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>
-            </span>
-          </div>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              University of Surrey, UK<br>
-              <a href="https://wcnc2026.ieee-wcnc.org/" target="_blank">
-                2026 IEEE Wireless Communications and Networking Conference (WCNC), Track 4: Emerging Technologies, Network Architectures, and Applications, April 2026
-              </a>
-            </span>
-          </div>
-
-          <div class="column has-text-centered">
-            <div class="publication-links">
-
-              <!-- Paper PDF link -->
-              <span class="link-block">
-                <a href="https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength_Paper.pdf" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Paper</span>
-                </a>
-              </span>
-
-              <!-- (Optional) supplementary, uncomment if you have one -->
-              <!--
-              <span class="link-block">
-                <a href="assets/TCPFlowLength_supMat.pdf" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Supplementary</span>
-                </a>
-              </span>
-              -->
-
-              <!-- Optional code button -->
-              <!--
-              <span class="link-block">
-                <a href="https://github.com/yourrepo" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fab fa-github"></i></span>
-                  <span>Code</span>
-                </a>
-              </span>
-              -->
-
-            </div>
-
-            <!-- Share buttons -->
-            <div class="columns is-centered" style="margin-top:0.75rem;">
-              <div class="column is-narrow">
-                <div class="buttons are-small is-centered">
-                  <a href="https://twitter.com/intent/tweet?url=https://andrewjohngilbert.github.io/TCPFlowLength/&text=Early TCP Flow Length Regression with Machine Learning (WCNC 2026)"
-                     target="_blank" class="button is-info is-light">
-                    <span class="icon"><i class="fab fa-twitter"></i></span><span>Tweet</span>
-                  </a>
-                  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://andrewjohngilbert.github.io/TCPFlowLength/"
-                     target="_blank" class="button is-link is-light">
-                    <span class="icon"><i class="fab fa-linkedin"></i></span><span>Share</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- TL;DR -->
-            <div class="content" style="margin-top:1rem;">
-              <div class="box" style="text-align:left;">
-                <p style="margin-bottom:0.5rem;">
+  <section class="section is-tight">
+    <div class="container">
+      <div class="summary-box">
+        <p>
                   <strong>TL;DR:</strong> We predict TCP flow length early from only the first 400&nbsp;ms of packets using an LSTM ensemble with Mixture Density Network regression, nearly halving mean absolute error on CAIDA and MAWI traces and enabling proactive SDN traffic engineering.
                 </p>
-                <ul style="margin-top:0;">
+                <ul>
                   <li><strong>Tokenisation</strong> aggregates TCP/IP packets into fixed 10&nbsp;ms bins, preserving temporal dynamics with low overhead.</li>
                   <li><strong>LSTM ensemble</strong> captures complementary temporal patterns across different flow-length regimes.</li>
                   <li><strong>Mixture Density Network</strong> outputs a probabilistic flow-length distribution, modelling uncertainty and multi-modal behaviour.</li>
                   <li><strong>Early prediction</strong> supports latency-aware routing and scheduling decisions before congestion develops.</li>
                 </ul>
-              </div>
-            </div>
-
-          </div><!-- column -->
-        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Teaser Image -->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/TCPFlowLength-Teaser.jpg" alt="Overview of early TCP flow-length regression framework">
-      <h2 class="subtitle has-text-centered">
-        Overview of our early TCP flow-length prediction framework. A Flow-Length Prediction Server receives tokenised TCP flows,
+      <img src="assets/TCPFlowLength-Teaser.jpg" alt="Overview of early TCP flow-length regression framework" width="1022" height="600">
+      <p class="figure-caption is-long">Overview of our early TCP flow-length prediction framework. A Flow-Length Prediction Server receives tokenised TCP flows,
         processes them with an LSTM ensemble and Mixture Density Network (MDN), and returns probabilistic flow-length estimates
-        to the SDN controller for proactive routing and scheduling.
-      </h2>
+        to the SDN controller for proactive routing and scheduling.</p>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- Abstract -->
-<section class="section hero is-light" id="abstract">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -230,27 +173,22 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- Method / Architecture -->
-<section class="hero teaser" id="method">
-  <div class="container is-max-desktop">
+  <section class="section" id="method">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Method Overview</h2>
-      <h2 class="subtitle has-text-centered">
-        Flows are tokenised into fixed 10&nbsp;ms time bins and processed by an ensemble of LSTMs that specialise in different
+      <p class="figure-caption is-long">Flows are tokenised into fixed 10&nbsp;ms time bins and processed by an ensemble of LSTMs that specialise in different
         flow-length time domains. Their concatenated features feed a Mixture Density Network (MDN), which regresses the full
-        flow-length distribution for each flow.
-      </h2>
-      <!-- Replace this with an exported architecture figure from the paper -->
-      <img src="assets/TCPFlowLength_Model.jpg" alt="Architecture of tokenised LSTM ensemble and MDN for flow-length prediction">
+        flow-length distribution for each flow.</p>
+      <img src="assets/TCPFlowLength_Model.jpg" alt="Architecture of tokenised LSTM ensemble and MDN for flow-length prediction" width="1053" height="614" loading="lazy">
     </div>
   </div>
-</section>
+  </section>
 
-<!-- Method Details -->
-<section class="section" id="method-details">
-  <div class="container is-max-desktop">
+  <section class="section is-tight" id="method-details">
+    <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <div class="content has-text-justified">
@@ -258,14 +196,12 @@
             Our framework predicts final TCP flow length using only early packets while remaining scalable to backbone traffic.
             It comprises a tokeniser, an LSTM ensemble for feature extraction, and a Mixture Density Network for probabilistic regression.
           </p>
-
           <h3 class="title is-5">1. TCP flow tokenisation</h3>
           <p>
             Raw packet traces are decoded into TCP flows and aggregated into fixed-size 10&nbsp;ms time bins. This tokenisation
             preserves temporal dynamics while regularising irregular arrival patterns and reducing data volume, exposing each flow
             as a short sequence of compact feature vectors.
           </p>
-
           <h3 class="title is-5">2. LSTM ensemble feature extractor</h3>
           <p>
             To capture diverse temporal characteristics across flow-length ranges, we partition flows into stratified temporal
@@ -273,14 +209,12 @@
             sequence is passed through all LSTMs; their hidden representations are concatenated into a single feature vector,
             providing a rich description of both short- and long-term behaviour.
           </p>
-
           <h3 class="title is-5">3. Mixture Density Network regression</h3>
           <p>
             The concatenated features are fed to a Mixture Density Network that outputs the parameters of a Gaussian mixture
             over flow length. This probabilistic regression captures uncertainty and possible multi-modal futures, avoiding
             the limitations of single-point estimates from conventional regression models.
           </p>
-
           <h3 class="title is-5">4. Early, proactive traffic engineering</h3>
           <p>
             By operating on only the first 400&nbsp;ms of each flow, our model provides early flow-length predictions suitable for
@@ -292,13 +226,11 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- Main Results -->
-<section class="section" id="results">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="results">
+    <div class="container is-max-desktop">
     <h2 class="title is-3">Main Results</h2>
-
     <div class="content">
       <p>
         We evaluate our LSTM–MDN framework on CAIDA and MAWI traces, comparing against linear regression, Bayesian regression,
@@ -311,9 +243,7 @@
       </p>
     </div>
 
-    <!-- ===================== Table I (schematic) ===================== -->
     <h3 class="title is-4">Table I – Mean Absolute Error (MAE) vs. Baselines</h3>
-
     <div class="table-container">
       <table class="table is-striped is-hoverable is-fullwidth is-size-7">
         <thead>
@@ -330,7 +260,6 @@
           </tr>
         </thead>
         <tbody>
-          <!-- MAWI -->
           <tr>
             <td rowspan="5"><strong>MAWI</strong></td>
             <td>LSTM–MDN (ours)</td>
@@ -368,7 +297,6 @@
             <td>≈4.73</td>
           </tr>
 
-          <!-- CAIDA -->
           <tr>
             <td rowspan="5"><strong>CAIDA</strong></td>
             <td>LSTM–MDN (ours)</td>
@@ -408,7 +336,6 @@
         </tbody>
       </table>
     </div>
-
     <div class="content is-small has-text-grey">
       <p>
         Our LSTM–MDN method consistently outperforms all baselines across both datasets and all observation windows, with
@@ -416,57 +343,46 @@
       </p>
     </div>
 
-    <!-- ===================== Figure 3 ===================== -->
-    <section class="hero teaser" id="fig3">
-      <div class="container is-max-desktop">
-        <div class="hero-body">
-          <h3 class="title is-4">Figure 3 – LSTM–MDN vs. NN Regression</h3>
-          <h4 class="subtitle has-text-centered">
-            Flow prediction time and mean absolute error as a function of observation window for the LSTM feature extractor
-            combined with either a standard neural network (NN) or an MDN regressor.
-          </h4>
-          <!-- Placeholder: replace with the exported version of Figure 3 -->
-          <img src="assets/TCPFlowLength_Fig3_LSTMNN_MDN.jpg" alt="20-LSTM feature extractor with NN vs MDN regression across MAWI and CAIDA datasets">
-        </div>
-      </div>
-    </section>
 
-    <!-- ===================== Figure 4 ===================== -->
-    <section class="hero teaser" id="fig4">
-      <div class="container is-max-desktop">
-        <div class="hero-body">
-          <h3 class="title is-4">Figure 4 – Varying Ensemble Size</h3>
-          <h4 class="subtitle has-text-centered">
-            Flow prediction time versus ensemble size for the LSTM–MDN framework on MAWI, demonstrating improved accuracy and
-            stability as the number of LSTMs increases up to twenty.
-          </h4>
-          <!-- Placeholder: replace with the exported version of Figure 4 -->
-          <img src="assets/TCPFlowLength_Fig4_EnsembleSize.jpg" alt="Flow prediction time using LSTM–MDN regression as the number of LSTM layers varies">
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== Figure 5 ===================== -->
-    <section class="hero teaser" id="fig5">
-      <div class="container is-max-desktop">
-        <div class="hero-body">
-          <h3 class="title is-4">Figure 5 – MCC during Pretraining</h3>
-          <h4 class="subtitle has-text-centered">
-            Average Matthews correlation coefficient (MCC) for the LSTM ensemble classification pretraining task as a function of
-            observation window, showing improved discrimination of flow-length time domains with longer windows.
-          </h4>
-          <!-- Placeholder: replace with the exported version of Figure 5 -->
-          <img src="assets/TCPFlowLength_Fig5_MCC.jpg" alt="Average MCC values during LSTM ensemble classification pretraining across MAWI and CAIDA datasets">
-        </div>
-      </div>
-    </section>
 
   </div>
-</section>
+  </section>
 
-<!-- Practical deployment and scalability -->
-<section class="section hero is-light" id="deployment">
-  <div class="container is-max-desktop">
+  <section class="section is-band is-tight" id="fig3">
+    <div class="container is-max-desktop">
+        <div class="hero-body">
+          <h3 class="title is-4">Figure 3 – LSTM–MDN vs. NN Regression</h3>
+          <p class="figure-caption">Flow prediction time and mean absolute error as a function of observation window for the LSTM feature extractor
+            combined with either a standard neural network (NN) or an MDN regressor.</p>
+          <img src="assets/TCPFlowLength_Fig3_LSTMNN_MDN.jpg" alt="20-LSTM feature extractor with NN vs MDN regression across MAWI and CAIDA datasets" width="1201" height="626" loading="lazy">
+        </div>
+      </div>
+  </section>
+
+  <section class="section is-band is-tight" id="fig4">
+    <div class="container is-max-desktop">
+        <div class="hero-body">
+          <h3 class="title is-4">Figure 4 – Varying Ensemble Size</h3>
+          <p class="figure-caption">Flow prediction time versus ensemble size for the LSTM–MDN framework on MAWI, demonstrating improved accuracy and
+            stability as the number of LSTMs increases up to twenty.</p>
+          <img src="assets/TCPFlowLength_Fig4_EnsembleSize.jpg" alt="Flow prediction time using LSTM–MDN regression as the number of LSTM layers varies" width="1201" height="683" loading="lazy">
+        </div>
+      </div>
+  </section>
+
+  <section class="section is-band is-tight" id="fig5">
+    <div class="container is-max-desktop">
+        <div class="hero-body">
+          <h3 class="title is-4">Figure 5 – MCC during Pretraining</h3>
+          <p class="figure-caption">Average Matthews correlation coefficient (MCC) for the LSTM ensemble classification pretraining task as a function of
+            observation window, showing improved discrimination of flow-length time domains with longer windows.</p>
+          <img src="assets/TCPFlowLength_Fig5_MCC.jpg" alt="Average MCC values during LSTM ensemble classification pretraining across MAWI and CAIDA datasets" width="1149" height="595" loading="lazy">
+        </div>
+      </div>
+  </section>
+
+  <section class="section" id="deployment">
+    <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Practical Deployment and Scalability</h2>
@@ -503,68 +419,46 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- System Integration / Server Visualisation -->
-<section class="hero teaser" id="viz-architecture">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="viz-architecture">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Flow-Length Prediction Server</h2>
-      <h2 class="subtitle has-text-centered">
-        Illustration of the Flow-Length Prediction Server integrated with the SDN controller. Tokenised TCP flows are forwarded
+      <p class="figure-caption is-long">Illustration of the Flow-Length Prediction Server integrated with the SDN controller. Tokenised TCP flows are forwarded
         from the data plane, processed by the LSTM–MDN model, and the resulting flow-length predictions are returned as telemetry
-        for proactive SDN control decisions.
-      </h2>
-      <!-- Replace with a system diagram (e.g. Figure 1 or 2 from the paper) -->
-      <img src="assets/TCPFlowLength-Teaser.jpg" alt="Flow-Length Prediction Server and SDN controller integration">
+        for proactive SDN control decisions.</p>
+      <img src="assets/TCPFlowLength-Teaser.jpg" alt="Flow-Length Prediction Server and SDN controller integration" width="1022" height="600" loading="lazy">
     </div>
   </div>
-</section>
+  </section>
 
-<!-- BibTeX -->
-<section class="section" id="BibTeX">
-  <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
-    <pre id="bibtex-entry"><code>@inproceedings{Orme2026TCPFlowLength,
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Orme2026TCPFlowLength,
   author    = {Anthony Orme and Anthony Adeyemi-Ejeye and Andrew Gilbert},
   title     = {Early TCP Flow Length Regression with Machine Learning},
   booktitle = {Proc. IEEE Wireless Communications and Networking Conference (WCNC), Track 4: Emerging Technologies, Network Architectures, and Applications},
   year      = {2026},
   month     = {April}
 }</code></pre>
-    <script>
-      function copyBibtex() {
-        var bib = document.getElementById('bibtex-entry').innerText;
-        navigator.clipboard.writeText(bib);
-      }
-    </script>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-          <p>
-            <strong>Early TCP Flow Length Regression with Machine Learning</strong> by
-            <a href="https://www.linkedin.com/in/tonyorme/" target="_blank">Anthony Orme</a>,
-            <a href="https://www.surrey.ac.uk/people/anthony-adeyemi-ejeye" target="_blank">Anthony Adeyemi-Ejeye</a>, and
-            <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>.<br>
-            <em>2026 IEEE Wireless Communications and Networking Conference (WCNC), Track 4: Emerging Technologies, Network Architectures, and Applications, April 2026</em>
-            <br><br>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-            adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            <br>
-            Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-              CC BY-SA 4.0</a>.
-          </p>
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FTCPFlowLength%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FTCPFlowLength%2F&amp;text=Early%20TCP%20Flow%20Length%20Regression%20with%20Machine%20Learning" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
 </body>
 </html>
